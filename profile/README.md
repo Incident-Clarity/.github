@@ -3,3 +3,22 @@
 I’m Aayan. I write about investigating security incidents and build the tools I use to publish my notes.
 
 [Read the blog →](https://incidentclarity.dpdns.org/)
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Incident-Clarity/Incident-Clarity.github.io">Incident Clarity</a></strong>
+      <p>Security write-ups and field notes from the blog.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Incident-Clarity/tracepoint">Trace Point</a></strong>
+      <p>A Hugo theme with local search and one-click code copying.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Incident-Clarity/Tracepoint-Mono">Tracepoint Mono</a></strong>
+      <p>A monospace font for reading source code and logs.</p>
+    </td>
+  </tr>
+</table>
