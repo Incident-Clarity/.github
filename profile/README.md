@@ -1,6 +1,6 @@
 [![Incident Clarity — Security research by Aayan](https://raw.githubusercontent.com/Incident-Clarity/.github/main/profile/incident-clarity.png)](https://incidentclarity.dpdns.org/)
 
-I’m Aayan. I write about investigating security incidents and build the tools I use to publish my notes.
+Incident Clarity is a collection of hands-on InfoSec notes, CTF walkthroughs, and experiments with Linux, security tools, and code. Open a terminal and follow along. :)
 
 [Read the blog →](https://incidentclarity.dpdns.org/)
 
