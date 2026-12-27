@@ -1,6 +1,6 @@
 [![Incident Clarity — Security research by Aayan](https://raw.githubusercontent.com/Incident-Clarity/.github/main/profile/incident-clarity.png)](https://incidentclarity.dpdns.org/)
 
-Incident Clarity is a collection of hands-on InfoSec notes, CTF walkthroughs, and experiments with Linux, security tools, and code. Open a terminal and follow along. :)
+Incident Clarity is a collection of hands-on InfoSec notes, CTF walkthroughs, Linux experiments, and projects that use the Blood programming language. Open a terminal and follow along 🩸👨‍💻
 
 [Read the blog →](https://incidentclarity.dpdns.org/)
 
